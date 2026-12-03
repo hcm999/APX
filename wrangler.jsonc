@@ -6,5 +6,7 @@
   "assets": {
     "directory": "./site",
     "binding": "ASSETS"
-  }
+  },
+  // 部署时自动创建 apx.ganaweb3.top 的 DNS 记录并绑定证书
+  "routes": [{ "pattern": "apx.ganaweb3.top", "custom_domain": true }]
 }
