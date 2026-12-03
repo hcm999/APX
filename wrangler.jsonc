@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers 部署配置：本地镜像优先，缺失资源由 Worker 回源
+  "name": "apx",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "apx-mirror",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mirror": "node mirror.mjs",
+    "start": "node server.mjs",
+    "dev": "npx --yes wrangler@4 dev",
+    "deploy": "npx --yes wrangler@4 deploy"
+  }
+}
